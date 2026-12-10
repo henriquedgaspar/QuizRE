@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resident Evil Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Resident Evil Quiz</h1>
+        <p class="intro">Teste seus conhecimentos sobre a franquia Resident Evil!</p>
+
+        <div id="areaQuiz">
+            <div class="progresso" id="progresso">Pergunta 1 de 10</div>
+
+            <form id="quiz">
+                <div class="pergunta" id="pergunta"></div>
+
+                <div class="botoes">
+                    <button type="button" id="anterior" onclick="voltarPergunta()">Anterior</button>
+                    <button type="button" id="proximo" onclick="proximaPergunta()">Próxima</button>
+                    <button type="button" id="corrigir" onclick="corrigirQuiz()">Corrigir</button>
+                </div>
+            </form>
+        </div>
+
+        <p id="aviso"></p>
+        <div id="areaResultado">
+            <p id="resultado"></p>
+            <button type="button" id="jogarNovamente" onclick="jogarNovamente()">Jogar novamente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
